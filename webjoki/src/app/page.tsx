@@ -3,9 +3,10 @@
 import React from 'react';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
-import HeroSection from '@/components/sections/HeroSection';
-import HowItWorks from '@/components/sections/HowItWorks';
-import JokiSection from '@/components/sections/JokiSection';
+import TopUpHero from '@/components/sections/TopUpHero';
+import TopUpSection from '@/components/sections/TopUpSection';
+import TopUpHowTo from '@/components/sections/TopUpHowTo';
+import PaymentSection from '@/components/sections/PaymentSection';
 import TestimonialsSection from '@/components/sections/TestimonialsSection';
 import FaqSection from '@/components/sections/FaqSection';
 
@@ -14,9 +15,10 @@ export default function HomePage() {
     <>
       <Navbar />
       <main>
-        <HeroSection />
-        <HowItWorks />
-        <JokiSection />
+        <TopUpHero />
+        <TopUpSection />
+        <TopUpHowTo />
+        <PaymentSection />
         <TestimonialsSection />
         <FaqSection />
       </main>

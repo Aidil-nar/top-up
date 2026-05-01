@@ -1,0 +1,273 @@
+.section {
+  position: relative;
+  padding: 100px 0;
+  background: var(--color-surface);
+  overflow: hidden;
+}
+
+/* ── Background blobs ── */
+.bgBlob1 {
+  position: absolute;
+  top: -100px;
+  left: -200px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(ellipse, rgba(147,197,253,0.05) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.bgBlob2 {
+  position: absolute;
+  bottom: -100px;
+  right: -200px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(ellipse, rgba(245,197,24,0.04) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* ── Groups layout ── */
+.groups {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+/* ── Single Group ── */
+.group {
+  background: rgba(13, 18, 33, 0.7);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 24px;
+  overflow: hidden;
+  transition: border-color 280ms ease;
+}
+
+.group:hover {
+  border-color: rgba(255,255,255,0.1);
+}
+
+/* Group header */
+.groupHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 28px;
+  background: rgba(255,255,255,0.02);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.groupIcon {
+  font-size: 1.4rem;
+}
+
+.groupLabel {
+  font-family: 'Bebas Neue', 'Rajdhani', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  color: var(--group-color, #93C5FD);
+  flex: 1;
+}
+
+.groupCount {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #4B5563;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Methods grid — horizontal row */
+.methodGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1px;
+  background: rgba(255,255,255,0.04);
+}
+
+/* Method card */
+.methodCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 24px;
+  background: var(--color-surface);
+  cursor: default;
+  transition: all 220ms ease;
+  position: relative;
+}
+
+.methodCard:hover {
+  background: rgba(255,255,255,0.04);
+  box-shadow: inset 0 0 0 1px var(--method-glow, rgba(147,197,253,0.15));
+}
+
+.methodCard:hover .methodName {
+  color: var(--method-color, #93C5FD);
+}
+
+/* Logo circle */
+.methodLogo {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  transition: all 220ms ease;
+}
+
+.methodCard:hover .methodLogo {
+  background: var(--method-glow, rgba(147,197,253,0.1));
+  border-color: rgba(255,255,255,0.12);
+  transform: scale(1.05);
+}
+
+.methodInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+  min-width: 0;
+}
+
+.methodName {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #E5E7EB;
+  transition: color 220ms ease;
+  white-space: nowrap;
+}
+
+.methodDesc {
+  font-size: 0.75rem;
+  color: #6B7280;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.methodCheck {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(34,197,94,0.12);
+  border: 1.5px solid rgba(34,197,94,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  color: #22C55E;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* ── Trust Bar ── */
+.trustBar {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: rgba(6, 8, 16, 0.7);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 20px;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+}
+
+.trustItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 32px;
+  flex: 1;
+  transition: background 220ms ease;
+}
+
+.trustItem:hover {
+  background: rgba(255,255,255,0.02);
+}
+
+.trustItem > div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.trustItem strong {
+  font-size: 0.9rem;
+  color: #E5E7EB;
+  font-weight: 700;
+}
+
+.trustItem p {
+  font-size: 0.78rem;
+  color: #6B7280;
+  line-height: 1.4;
+}
+
+.trustIcon {
+  font-size: 1.8rem;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 8px rgba(147,197,253,0.3));
+}
+
+.trustDivider {
+  width: 1px;
+  height: 56px;
+  background: rgba(255,255,255,0.05);
+  flex-shrink: 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .methodGrid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+  .trustBar {
+    flex-wrap: wrap;
+  }
+  .trustDivider {
+    display: none;
+  }
+  .trustItem {
+    flex: 1 1 calc(50% - 1px);
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 64px 0;
+  }
+  .methodGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .methodCard {
+    padding: 16px;
+    gap: 10px;
+  }
+  .methodLogo {
+    width: 38px;
+    height: 38px;
+    font-size: 1.2rem;
+  }
+  .groupHeader {
+    padding: 16px 20px;
+  }
+  .trustItem {
+    flex: 1 1 100%;
+    padding: 16px 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .methodGrid {
+    grid-template-columns: 1fr;
+  }
+}

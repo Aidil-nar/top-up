@@ -33,8 +33,8 @@
 }
 
 .itemOpen {
-  border-color: rgba(245,197,24,0.25);
-  box-shadow: 0 0 20px rgba(245,197,24,0.06);
+  border-color: rgba(147,197,253,0.3);
+  box-shadow: 0 0 20px rgba(147,197,253,0.08);
 }
 
 .question {
@@ -52,7 +52,7 @@
 }
 
 .question:hover {
-  color: var(--color-accent);
+  color: #93C5FD;
 }
 
 .questionText {
@@ -70,7 +70,7 @@
 
 .itemOpen .chevron {
   transform: rotate(180deg);
-  color: var(--color-accent);
+  color: #93C5FD;
 }
 
 .answer {

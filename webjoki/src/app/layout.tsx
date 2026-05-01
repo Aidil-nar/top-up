@@ -2,25 +2,27 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const viewport: Viewport = {
-  themeColor: '#0A0C12',
+  themeColor: '#060810',
 };
 
 export const metadata: Metadata = {
-  title: 'JokiMLBB.id — Joki Mobile Legends Profesional, Cepat & Aman',
+  title: 'DiamondML — Top Up Diamond Mobile Legends Instan & Terpercaya',
   description:
-    'Layanan joki Mobile Legends Bang Bang terpercaya. Naik rank dari Warrior hingga Mythical Glory dengan booster profesional. Akun aman, garansi rank, harga terjangkau.',
+    'Top up diamond Mobile Legends Bang Bang (MLBB) instan, murah, dan legal. Diamond masuk 1–5 menit. Tersedia Weekly Diamond Pass, Twilight Pass, bonus First Top Up. Bayar via QRIS, e-wallet, dan transfer bank.',
   keywords: [
-    'joki mlbb',
-    'joki mobile legends',
-    'boost rank mlbb',
-    'naik rank mobile legends',
-    'joki rank aman',
-    'joki mythic mlbb',
+    'top up diamond mlbb',
+    'top up mobile legends',
+    'beli diamond mlbb',
+    'diamond mobile legends murah',
+    'top up ml instan',
+    'weekly diamond pass',
+    'twilight pass mlbb',
+    'top up ml legal',
   ],
   openGraph: {
-    title: 'JokiMLBB.id — Naik Rank MLBB Cepat & Aman',
+    title: 'DiamondML — Top Up Diamond MLBB Instan & Murah',
     description:
-      'Booster profesional, akun aman, garansi naik rank atau uang kembali.',
+      'Diamond masuk 1–5 menit. 100% legal & aman. QRIS, e-wallet, dan transfer bank.',
     type: 'website',
     locale: 'id_ID',
   },

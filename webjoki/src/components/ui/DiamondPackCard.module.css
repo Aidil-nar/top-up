@@ -1,0 +1,147 @@
+.card {
+  position: relative;
+  background: rgba(17, 24, 39, 0.7);
+  border: 1.5px solid rgba(255, 255, 255, 0.07);
+  border-radius: 16px;
+  padding: 20px 16px;
+  cursor: pointer;
+  transition: all 280ms cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  overflow: visible;
+  width: 100%;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(245, 197, 24, 0.35);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 20px rgba(245, 197, 24, 0.1);
+}
+
+.selected {
+  border-color: #F5C518 !important;
+  background: rgba(245, 197, 24, 0.08) !important;
+  box-shadow: 0 0 0 3px rgba(245, 197, 24, 0.2), 0 8px 32px rgba(245, 197, 24, 0.15) !important;
+}
+
+.popular {
+  border-color: rgba(245, 197, 24, 0.4);
+}
+
+.popularBadge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #F5C518, #F59E0B);
+  color: #0A0C12;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  padding: 3px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+.iconArea {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gemIcon {
+  font-size: 2rem;
+  filter: drop-shadow(0 0 10px rgba(147, 197, 253, 0.6));
+  animation: gemFloat 3s ease-in-out infinite;
+}
+
+@keyframes gemFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-4px) rotate(5deg); }
+}
+
+.bonusBadge {
+  position: absolute;
+  top: -6px;
+  right: -18px;
+  background: linear-gradient(135deg, #22C55E, #16A34A);
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.diamondValue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.mainDiamond {
+  font-family: 'Bebas Neue', 'Rajdhani', sans-serif;
+  font-size: 1.6rem;
+  color: #93C5FD;
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.bonusLine {
+  font-size: 0.68rem;
+  color: #22C55E;
+  font-weight: 600;
+}
+
+.firstBonus {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(245, 197, 24, 0.1);
+  border: 1px solid rgba(245, 197, 24, 0.2);
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 0.65rem;
+  color: #F5C518;
+  font-weight: 600;
+}
+
+.firstBonusIcon {
+  font-size: 0.8rem;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #E5E7EB;
+  margin-top: 4px;
+}
+
+.checkmark {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 22px;
+  height: 22px;
+  background: #F5C518;
+  color: #0A0C12;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 900;
+  animation: popIn 0.2s ease forwards;
+}
+
+@keyframes popIn {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}

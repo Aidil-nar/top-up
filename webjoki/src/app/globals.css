@@ -1,16 +1,17 @@
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
-/* 🎨 Midnight Arena — Global CSS             */
+/* 💎 DiamondML — Global CSS                  */
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
 
 /* ━━━━━━━━━━━ CSS Variables ━━━━━━━━━━━ */
 :root {
-  --color-bg:       #0A0C12;
-  --color-surface:  #111827;
-  --color-surface-2: #1a2235;
-  --color-accent:   #F5C518;
-  --color-accent-2: #3B82F6;
+  --color-bg:       #060810;
+  --color-surface:  #0D1221;
+  --color-surface-2: #131929;
+  --color-accent:   #93C5FD;
+  --color-accent-2: #F5C518;
+  --color-accent-3: #A855F7;
   --color-text:     #E5E7EB;
   --color-muted:    #6B7280;
   --color-danger:   #EF4444;
@@ -29,10 +30,11 @@
   --transition:      280ms cubic-bezier(0.4,0,0.2,1);
   --transition-slow: 500ms cubic-bezier(0.4,0,0.2,1);
 
-  --shadow-glow-accent:  0 0 24px rgba(245,197,24,0.35), 0 0 60px rgba(245,197,24,0.12);
-  --shadow-glow-blue:    0 0 24px rgba(59,130,246,0.4),  0 0 60px rgba(59,130,246,0.12);
+  --shadow-glow-accent:  0 0 24px rgba(147,197,253,0.35), 0 0 60px rgba(147,197,253,0.12);
+  --shadow-glow-blue:    0 0 24px rgba(147,197,253,0.4),  0 0 60px rgba(147,197,253,0.12);
+  --shadow-glow-gold:    0 0 24px rgba(245,197,24,0.35),  0 0 60px rgba(245,197,24,0.12);
   --shadow-card:         0 4px 24px rgba(0,0,0,0.4);
-  --shadow-card-hover:   0 8px 48px rgba(0,0,0,0.6), 0 0 0 1px rgba(245,197,24,0.2);
+  --shadow-card-hover:   0 8px 48px rgba(0,0,0,0.6), 0 0 0 1px rgba(147,197,253,0.2);
 }
 
 /* ━━━━━━━━━━━ Reset & Base ━━━━━━━━━━━ */
@@ -118,15 +120,15 @@ input, select, textarea { font-family: var(--font-body); }
 
 /* Primary CTA — animated gradient border */
 .btn-primary {
-  background: linear-gradient(135deg, #F5C518, #F59E0B);
-  color: #0A0C12;
+  background: linear-gradient(135deg, #93C5FD, #3B82F6);
+  color: #06080F;
   font-weight: 700;
-  box-shadow: 0 0 20px rgba(245,197,24,0.4);
+  box-shadow: 0 0 20px rgba(147,197,253,0.35);
   animation: borderPulse 3s ease-in-out infinite alternate;
 }
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 40px rgba(245,197,24,0.6), 0 8px 24px rgba(0,0,0,0.4);
+  box-shadow: 0 0 40px rgba(147,197,253,0.5), 0 8px 24px rgba(0,0,0,0.4);
 }
 .btn-primary:active { transform: translateY(0); }
 
@@ -156,9 +158,9 @@ input, select, textarea { font-family: var(--font-body); }
 
 /* ━━━━━━━━━━━ Animated Gradient Border on CTA ━━━━━━━━━━━ */
 @keyframes borderPulse {
-  0%   { box-shadow: 0 0 16px rgba(245,197,24,0.3); }
-  50%  { box-shadow: 0 0 40px rgba(245,197,24,0.6), 0 0 60px rgba(245,197,24,0.2); }
-  100% { box-shadow: 0 0 16px rgba(245,197,24,0.3); }
+  0%   { box-shadow: 0 0 16px rgba(147,197,253,0.3); }
+  50%  { box-shadow: 0 0 40px rgba(147,197,253,0.6), 0 0 60px rgba(147,197,253,0.2); }
+  100% { box-shadow: 0 0 16px rgba(147,197,253,0.3); }
 }
 
 /* ━━━━━━━━━━━ Section Base ━━━━━━━━━━━ */
@@ -172,7 +174,7 @@ input, select, textarea { font-family: var(--font-body); }
   font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--color-accent);
+  color: #93C5FD;
   margin-bottom: 12px;
 }
 
@@ -215,7 +217,7 @@ input, select, textarea { font-family: var(--font-body); }
 .card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-card-hover);
-  border-color: rgba(245,197,24,0.25);
+  border-color: rgba(147,197,253,0.25);
 }
 
 /* ━━━━━━━━━━━ Diagonal Divider ━━━━━━━━━━━ */
@@ -368,7 +370,7 @@ input, select, textarea { font-family: var(--font-body); }
 
 /* ━━━━━━━━━━━ Gradient Text ━━━━━━━━━━━ */
 .gradient-text {
-  background: linear-gradient(135deg, #F5C518 0%, #F59E0B 40%, #FB923C 100%);
+  background: linear-gradient(135deg, #93C5FD 0%, #60A5FA 40%, #A855F7 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -385,10 +387,10 @@ input, select, textarea { font-family: var(--font-body); }
 .glow-separator {
   width: 60px;
   height: 3px;
-  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-2));
+  background: linear-gradient(90deg, #93C5FD, #A855F7);
   border-radius: 2px;
   margin: 16px auto 0;
-  box-shadow: 0 0 12px rgba(245,197,24,0.5);
+  box-shadow: 0 0 12px rgba(147,197,253,0.5);
 }
 
 /* ━━━━━━━━━━━ Connector Line ━━━━━━━━━━━ */

@@ -114,6 +114,32 @@ export interface NavLink {
   href: string;
 }
 
+// Top Up Diamond types
+export interface TopUpPackage {
+  id: string;
+  diamond: number;
+  bonusDiamond: number;
+  price: number;
+  isPopular: boolean;
+  firstTopUpBonus: number;
+  category: 'diamond';
+}
+
+export interface TopUpPass {
+  id: string;
+  name: string;
+  shortName: string;
+  price: number;
+  description: string;
+  immediateReward: string;
+  dailyReward: string;
+  totalReward: string;
+  color: string;
+  glowColor: string;
+  icon: string;
+  badge: string;
+}
+
 // Rank color mapping
 export const RANK_COLORS: Record<string, string> = {
   'Warrior': '#9CA3AF',

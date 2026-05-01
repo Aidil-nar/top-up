@@ -24,8 +24,8 @@ export default function Navbar() {
       <div className={`container ${styles.container}`}>
         {/* Logo */}
         <Link href="/" className={styles.logo}>
-          <span className={styles.logoIcon}>⚔️</span>
-          <span className={styles.logoText}>JokiMLBB<span className={styles.accent}>.id</span></span>
+          <span className={styles.logoIcon}>💎</span>
+          <span className={styles.logoText}>Diamond<span className={styles.accent}>ML</span></span>
         </Link>
 
         {/* Desktop Nav */}
@@ -39,17 +39,17 @@ export default function Navbar() {
 
         {/* CTA & Mobile Toggle */}
         <div className={styles.actions}>
-          <div className={styles.authGroup}>
-            <Link href="/login" className={styles.loginBtn}>
-              Masuk
-            </Link>
-            <Link href="/register" className={styles.registerBtn}>
-              Daftar
-            </Link>
-          </div>
-          
-          <Link href="/#pricing" className={`btn btn-primary ${styles.ctaDesktop}`}>
-            Pesan Sekarang
+          <a
+            href="https://wa.me/6281234567890"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`${styles.waBtn} ${styles.ctaDesktopWa}`}
+          >
+            <span>📱</span> WhatsApp
+          </a>
+
+          <Link href="/#topup-form" className={`btn btn-primary ${styles.ctaDesktop}`}>
+            Top Up Sekarang
           </Link>
 
           <button
@@ -77,33 +77,26 @@ export default function Navbar() {
               {link.label}
             </Link>
           ))}
-          
+
           <div className={styles.mobileAuthDivider} />
-          
-          <div className={styles.mobileAuthGroup}>
-            <Link 
-              href="/login" 
-              className={styles.mobileLoginBtn}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Masuk
-            </Link>
-            <Link 
-              href="/register" 
-              className={styles.mobileRegisterBtn}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Daftar
-            </Link>
-          </div>
+
+          <a
+            href="https://wa.me/6281234567890"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.mobileWaBtn}
+            onClick={() => setMobileMenuOpen(false)}
+          >
+            📱 Hubungi via WhatsApp
+          </a>
 
           <Link
-            href="/#pricing"
+            href="/#topup-form"
             className="btn btn-primary"
             style={{ width: '100%', marginTop: '8px' }}
             onClick={() => setMobileMenuOpen(false)}
           >
-            Pesan Sekarang
+            💎 Top Up Sekarang
           </Link>
         </div>
       </div>
