@@ -1,13 +1,10 @@
-# Web-Joki_MLBB
+# Top-Up_MLBB
 
-Platform layanan joki Mobile Legends profesional, cepat, dan aman.
+Platform layanan Top up Mobile Legends profesional, cepat, dan aman.
 
 ## Fitur Utama
-- **Joki Eceran (Bintang):** Layanan per-bintang dari Warrior hingga Mythical Immortal.
-- **Joki Gendong:** Main bareng booster profesional dan VIP.
-- **Joki Classic:** Paket winrate classic.
-- **Joki Magic Chess (MCGG):** Joki auto battler Magic Chess.
-- **Joki Paketan & MLBB Rising Open:** Paket khusus turnamen kota, provinsi, regional.
+Top Up mObile legends
+
 
 ## Teknologi
 - Next.js (App Router)
